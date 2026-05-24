@@ -12,3 +12,9 @@ jobs:
     steps:
       - name: Print test actions message
         run: echo "Hello World!"
+
+      - name: Checkout repository
+        uses: actions/checkout@v6.0.2
+
+      - name: List repository files
+        run: ls -la
